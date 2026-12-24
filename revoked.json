@@ -1,0 +1,9 @@
+{
+    "schemaVersion":  1,
+    "updatedAt":  "2026-12-24T22:30:56Z",
+    "revoked":  [
+
+                ],
+    "alg":  "RS256",
+    "signature":  "cuc+Q4yq/dWIQId2H1vp881YwmKzZM5r3SVziZL516HJdn4OTLRgpjQbqXfaYkYB0YNPzlqQEJx77rzOnFtlLhkdKjm98euQEmUnlVHmyhswS5Fe6OX0grGYvvcQmhSsAPZTU172uK8rG906wr8LmaWgII23gsUdfutX+F+e04M8LRNoXI9xDam97XY+Wkph+0McQCfJPgeJJ/IaUj0R0TrXK5i8tolqe0pYSyKUq3L75gH2uLbFZnCtjFtF2d5cRcSGB3SrGVvnqnN9sCD6fuawIA9VLiZVtNVBEGKCEh9urcXGudiUTPk+AXZl/hAOicHjwRanvoi3udCCp/6bfQ=="
+}
