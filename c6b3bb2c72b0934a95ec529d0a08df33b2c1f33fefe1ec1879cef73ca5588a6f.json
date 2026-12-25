@@ -1,0 +1,11 @@
+{
+    "schemaVersion":  1,
+    "licenseId":  "LIC-20261225-39632B0C",
+    "issuedAt":  "2026-12-25T18:50:42Z",
+    "expiresAt":  "2026-12-28T18:50:42Z",
+    "saveUuidHash":  "c6b3bb2c72b0934a95ec529d0a08df33b2c1f33fefe1ec1879cef73ca5588a6f",
+    "deviceHash":  "",
+    "tier":  "pro",
+    "alg":  "RS256",
+    "signature":  "HKqz2LW+VGckI/ZlGQhrKexoTs5dHDAL/Bbbo0ox1rhr4chYnuURaoZY33KzBGZXQdfL8kq4YE+Ai8UVz2QD0a+Q7LoqKqA2sNmVQnLY0rA8S/WSi9LAXdq6hxoCfpIarE2eOnBfjfgmzXwuGWw3SojYhWxmszwglDNLLWcqmqhdpoQ1AHDYTU/2w1G+qoN2dB4L0jB2v/RXXwkgOju7WIoYkTzofA1Qk+3dhj4u/mc0GUawKL32UMyQbLFmwAg2i8t97nUDectgJqRX4co0ZlWkBcbRL6g2AG3WCX0ShE/IknJkRxoNZGVUQISKUwmgVFo7skcIy6vDYhJI/l9hHQ=="
+}
